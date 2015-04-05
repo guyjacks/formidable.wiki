@@ -12,4 +12,13 @@
 * support for file uploads
 
 ###v0.1.3-dev
-* register custom validators
+* replicate built-in validators of wtforms
+
+###v0.1.4-dev
+* add support for custom validators
+
+###v0.1.5-dev
+* sanitize user submitted data - perhaps implement as a built-in filter
+
+###v0.1.6-dev
+* add support for csrf token generation and validation - built-in filter & validator?
