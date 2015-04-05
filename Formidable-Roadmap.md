@@ -6,7 +6,7 @@
 * required built-in validator
 
 ###v0.1.1-dev
-* support for all html form input types
+* support for all html form input types except for file uploads
 
 ###v0.1.2-dev
 * support for file uploads
