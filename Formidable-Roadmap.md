@@ -1,7 +1,7 @@
 ###v0.1.0-dev
 * config from python dict
-+ field types
-+ built-in validators
+..* field types
+..* built-in validators
 * support text input fields
 * required built-in validator
 
