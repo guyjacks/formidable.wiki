@@ -1,5 +1,3 @@
-#Formidable roadmap
-
 ###v0.1.0-dev
 * config from python dict
 ** field types
