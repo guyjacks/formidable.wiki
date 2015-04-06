@@ -1,9 +1,8 @@
 ###v0.1.0-dev
-* config from python dict
-  * field types
-  * built-in validators
-  * must_be_present flag
-* initialize form object
+* ~~config from python dict~~
+  * ~~field types~~
+  * ~~built-in validators~~
+  * ~~must_be_present flag~~
 * implement process method
   * adds data field to corresponding field attribute
 * support text input fields
