@@ -6,8 +6,8 @@
 * implement process method
   * adds data field to corresponding field attribute
 * support text input fields
-* built-in validator for required input (value_is_required)
-* implement register method
+* ~~built-in validator for required input (value_is_required)~~
+* ~~implement add_validator~~
 * implement validates method
 
 ###v0.1.1-dev
