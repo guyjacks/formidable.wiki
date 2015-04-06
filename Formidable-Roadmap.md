@@ -4,8 +4,8 @@
   * ~~built-in validators~~
   * ~~must_be_present flag~~
 * ~~implement add_field~~
-* implement load_data()
-  * adds data field to corresponding field attribute
+* ~~implement load_data()~~
+  * ~~adds data field to corresponding field attribute~~
 * support text input fields
 * ~~built-in validator for required input (value_is_required)~~
 * ~~implement add_validator~~
