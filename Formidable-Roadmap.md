@@ -33,4 +33,5 @@
 
 ###v0.1.7-dev
 * raise exceptions
-  * raise exception if validators do not have all four required parameters
+  * add_validator
+    * raise exception if validators do not have all four required parameters
