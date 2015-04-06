@@ -2,11 +2,11 @@
 * config from python dict
   * field types
   * built-in validators
-  * required flag
+  * must_be_present flag
 * initialize form object
 * implement process method
 * support text input fields
-* built-in validator for required input
+* built-in validator for required input (value_is_required)
 * implement register method
 * implement validates method
 
