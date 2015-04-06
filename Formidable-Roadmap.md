@@ -2,8 +2,13 @@
 * config from python dict
   * field types
   * built-in validators
+  * required flag
+* initialize form object
+* implement process method
 * support text input fields
-* required built-in validator
+* built-in validator for required input
+* implement register method
+* implement validates method
 
 ###v0.1.1-dev
 * support for all html form input types except for file uploads
