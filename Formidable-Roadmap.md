@@ -5,6 +5,7 @@
   * must_be_present flag
 * initialize form object
 * implement process method
+  * adds data field to corresponding field attribute
 * support text input fields
 * built-in validator for required input (value_is_required)
 * implement register method
@@ -12,6 +13,9 @@
 
 ###v0.1.1-dev
 * support for all html form input types except for file uploads
+* implement form.data('json') which will return the json encoded data
+* implement form.data('dict') which will return a python dictionary containing the data
+* implement form.field.data which should be set to the value for the field
 
 ###v0.1.2-dev
 * support for file uploads
