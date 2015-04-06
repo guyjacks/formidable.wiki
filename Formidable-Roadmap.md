@@ -30,3 +30,7 @@
 
 ###v0.1.6-dev
 * add support for csrf token generation and validation - built-in filter & validator?
+
+###v0.1.7-dev
+* raise exceptions
+  * raise exception if validators do not have all four required parameters
