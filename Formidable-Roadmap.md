@@ -36,3 +36,5 @@
 * raise exceptions
   * add_validator
     * raise exception if validators do not have all four required parameters
+###v0.1.8-dev
+* integrate test with setup tools: https://pytest.org/latest/goodpractises.html
